@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  font-family: "Ubuntu", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+.hero img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+.top {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.facts {
+
+  width: 30%;
+  padding: 20px;
+}
+.short-desc {
+  width: 70%;
+}
+section {
+  padding: 20px;
+}
+.full {
+  width: 100%;
+}
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+.image-grid img {
+  width: 100%;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+.video-grid iframe {
+  width: 100%;
+  height: 250px;
+}
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.article-grid img {
+  width: 100%;
+}
+.download {
+  display: block;
+  margin: 20px 0;
+  font-size: 20px;
+}
+.disclaimer {
+  
+   background: rgba(15, 15, 15, 0.091);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);  /* Safari */
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  padding: 30px;
+}
+.screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.credits-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+.credits-grid img {
+  height: 70px;
+}
+
+.hero {
+  background-image: url("assets/credits/6.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
